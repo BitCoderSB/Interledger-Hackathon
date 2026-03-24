@@ -13,6 +13,7 @@ yarn-debug.log*
 yarn-error.log*
 lerna-debug.log*
 .pnpm-debug.log*
+private.key
 
 # Diagnostic reports (https://nodejs.org/api/report.html)
 report.[0-9]*.[0-9]*.[0-9]*.[0-9]*.json
@@ -144,3 +145,6 @@ dist
 .svelte-kit
 
 # End of https://www.toptal.com/developers/gitignore/api/dotenv,node
+
+# Modelos de ML grandes - deben descargarse por separado
+frontend/public/models/arcface.onnx
